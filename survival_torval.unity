@@ -30907,7 +30907,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e17a2ccf71e902840ae1beca4d34117e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MapVersion: 32
+  MapVersion: 33
   MapName: Torval Ruins
   MapAuthor: Dnawrkshp
   MapDescription: '\red\[HARD]\normal\
@@ -100139,6 +100139,7 @@ MonoBehaviour:
   Lights: 1
   MinimapTextureOverride: {fileID: 2800000, guid: 686ab5f2d051bb44ca1db2d605fd6a87, type: 3}
   MinimapResolution: 4096
+  CustomMusicTracks: []
   PostExposure: 0
   PostColorFilter: {r: 1, g: 1, b: 1, a: 1}
   FogOverride: 1
