@@ -25209,6 +25209,7 @@ Transform:
   - {fileID: 538927399}
   - {fileID: 590981966}
   - {fileID: 1049064210}
+  - {fileID: 1761837666}
   - {fileID: 960191207}
   - {fileID: 616255129}
   - {fileID: 2146832394}
@@ -30892,7 +30893,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e17a2ccf71e902840ae1beca4d34117e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  MapVersion: 35
+  MapVersion: 36
   MapName: Torval Ruins
   MapAuthor: Dnawrkshp
   MapDescription: '\red\[HARD]\normal\
@@ -107462,7 +107463,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_MeshFilter: {fileID: 848995287}
   m_MaterialId: 2c
-  m_Normals: 3
+  m_Normals: 2
   m_RecalculateNormalsFactor: 1.42
   m_Render: 0
   m_UseColliderIdOverrides: 0
@@ -212220,6 +212221,78 @@ MonoBehaviour:
   InstancedCollider: 0
   RenderInstancedCollider: 0
   InstancedColliderIdOverrides: []
+  InstancedColliderOverride: {fileID: 0}
+--- !u!1 &1761837665
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1761837666}
+  - component: {fileID: 1761837667}
+  m_Layer: 7
+  m_Name: 8789 (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1761837666
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1761837665}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.016475542, y: -0.5075876, z: -0.05699641, w: 0.859555}
+  m_LocalPosition: {x: 276.002, y: 108.989, z: 385.744}
+  m_LocalScale: {x: 3.6532362, y: 0.99999994, z: 3.6532362}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 182465524}
+  m_LocalEulerAnglesHint: {x: -4.944, y: -60.924, z: -4.678}
+--- !u!114 &1761837667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1761837665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b19213fa37182b43afed061800a35c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OClass: 8789
+  Reflection:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+  GroupId: 0
+  RenderDistance: 50
+  Tint: {r: 0.671875, g: 0.671875, b: 0.796875, a: 1}
+  DZOBrightness: 1
+  InstancedCollider: 1
+  RenderInstancedCollider: 0
+  InstancedColliderIdOverrides:
+  - MaterialName: col_2f
+    OverrideId: 2f
   InstancedColliderOverride: {fileID: 0}
 --- !u!1 &1763376096
 GameObject:
